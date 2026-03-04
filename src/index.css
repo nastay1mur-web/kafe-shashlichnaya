@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", "Inter", sans-serif;
+  
+  --color-brand-orange: #F27D26;
+  --color-brand-black: #0A0A0A;
+  --color-brand-graphite: #1A1A1A;
+  --color-brand-beige: #F5F2ED;
+}
+
+@layer base {
+  body {
+    @apply bg-brand-black text-brand-beige font-sans;
+  }
+  
+  h1, h2, h3, h4 {
+    @apply font-display font-black uppercase tracking-tighter;
+  }
+}
+
+.chopped-text {
+  text-shadow: 2px 2px 0px rgba(0,0,0,0.5);
+}
+
+.glass-card {
+  @apply bg-white/5 backdrop-blur-md border border-white/10;
+}
+
+.fire-gradient {
+  background: radial-gradient(circle at center, rgba(242, 125, 38, 0.15) 0%, transparent 70%);
+}
+
+.wood-texture {
+  background-image: url('https://www.transparenttextures.com/patterns/dark-wood.png');
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  @apply bg-brand-black;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-brand-orange/50 rounded-full hover:bg-brand-orange;
+}
